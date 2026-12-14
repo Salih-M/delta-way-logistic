@@ -14,7 +14,7 @@ import {
   Mail,
 } from "lucide-react";
 
-import BrandLogo from "./BrandLogo";
+import DeltaWayLogoWhite from "../assets/logo/delta_way_logistics_logo_white.png";
 import FooterBgImg from "../assets/images/footer/footer_bg.webp";
 
 const serviceLinks = [
@@ -220,7 +220,19 @@ function Footer() {
         <div className="grid gap-10 border-t border-white/15 py-8 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr] lg:gap-12 lg:py-12">
           {/* Company introduction */}
           <div>
-            <BrandLogo variant="dark" />
+            <Link
+              to="/"
+              className="inline-flex items-center"
+              aria-label="Delta Way Logistics — Home"
+            >
+              <img
+                src={DeltaWayLogoWhite}
+                alt="Delta Way Logistics"
+                className="h-auto w-[200px] object-contain sm:w-[220px] lg:w-[240px]"
+                loading="lazy"
+                decoding="async"
+              />
+            </Link>
 
             <p className="mt-6 max-w-sm text-sm leading-7 text-white/70">
               {t("footer.description")}

@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
-import DeltaWayLogo from "../assets/logo/delta_way_logo.png";
+import DeltaWayLogo from "../assets/logo/delta_way_logistics_logo.png";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 const navigation = [
