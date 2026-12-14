@@ -1,0 +1,547 @@
+{
+  "common": {
+    "companyName": "Delta Way Logistics",
+    "getQuote": "Teklif Al",
+    "learnMore": "Detaylı Bilgi",
+    "contactUs": "Bize Ulaşın",
+    "exploreServices": "Hizmetlerimizi Keşfedin",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetlerimiz",
+    "network": "Global Ağımız",
+    "contact": "İletişim"
+  },
+  "footer": {
+    "cta": {
+      "titleFirst": "İşinizi birlikte",
+      "titleHighlight": "ileriye taşıyalım.",
+      "description": "Bir sonraki uluslararası sevkiyatınız burada başlıyor."
+    },
+    "description": "Deniz, kara ve hava yolu taşımacılığı ile işletmeleri ve dünya pazarlarını birbirine bağlayan uluslararası lojistik çözümleri.",
+    "services": "Hizmetlerimiz",
+    "company": "Kurumsal",
+    "enquiries": "İş Birliği ve Talepler",
+    "enquiriesDescription": "Bir sevkiyat mı planlıyorsunuz? Ekibimizle iletişime geçin.",
+    "rights": "Tüm hakları saklıdır.",
+    "backToTop": "Yukarı dön"
+  },
+  "services": {
+    "sea": "Deniz Yolu Taşımacılığı",
+    "road": "Kara Yolu Taşımacılığı",
+    "air": "Hava Yolu Taşımacılığı"
+  },
+  "hero": {
+    "eyebrow": "Uluslararası Lojistik",
+    "controls": {
+      "pause": "Slayt gösterisini duraklat",
+      "play": "Slayt gösterisini başlat",
+      "selectService": "Taşımacılık hizmetini seçin"
+    },
+    "slides": {
+      "sea": {
+        "titleFirst": "Pazarları buluşturuyoruz.",
+        "titleHighlight": "Okyanusların ötesinde.",
+        "description": "İşletmeleri ve dünya pazarlarını kıtalar arasında birbirine bağlayan uluslararası deniz yolu taşımacılığı çözümleri."
+      },
+      "road": {
+        "titleFirst": "İşletmeleri buluşturuyoruz.",
+        "titleHighlight": "Sınırların ötesinde.",
+        "description": "İşletmeleri farklı ülkeler ve pazarlarla buluşturan uluslararası kara yolu taşımacılığı çözümleri."
+      },
+      "air": {
+        "titleFirst": "Dünyayı birbirine bağlıyoruz.",
+        "titleHighlight": "Ufukların ötesinde.",
+        "description": "Zaman hassasiyeti olan sevkiyatlar ve küresel iş ihtiyaçları için uluslararası hava yolu taşımacılığı çözümleri."
+      }
+    }
+  },
+  "servicesSection": {
+    "eyebrow": "Uzmanlık Alanlarımız",
+    "titleFirst": "Üç taşıma yolu.",
+    "titleHighlight": "Tek global hedef.",
+    "description": "İşletmenizin ihtiyaçlarına yönelik uluslararası deniz, kara ve hava yolu taşımacılığı çözümleri.",
+    "explore": "Hizmeti keşfedin",
+    "viewAll": "Tüm hizmetlerimiz",
+    "items": {
+      "sea": {
+        "description": "İşletmeleri ve dünya pazarlarını okyanusların ötesinde buluşturan uluslararası deniz yolu taşımacılığı çözümleri."
+      },
+      "road": {
+        "description": "İşletmeleri farklı ülkeler ve destinasyonlarla buluşturan uluslararası kara yolu taşımacılığı çözümleri."
+      },
+      "air": {
+        "description": "Zaman hassasiyeti olan sevkiyatlar ve küresel taşıma ihtiyaçları için uluslararası hava yolu taşımacılığı çözümleri."
+      }
+    }
+  },
+  "aboutSection": {
+    "eyebrow": "Delta Way Logistics Hakkında",
+    "titleFirst": "Tek iş ortağı.",
+    "titleSecond": "Üç taşıma yolu.",
+    "titleHighlight": "Tek dünya.",
+    "description": "Delta Way Logistics, uluslararası deniz, kara ve hava yolu taşımacılığı çözümlerini bir araya getirerek işletmeleri sınırların ötesindeki pazarlarla buluşturur.",
+    "subDescription": "Farklı taşıma yolları. Tek bir ortak amaç: İşinizi sınırların ötesine taşımak.",
+    "button": "Hakkımızda daha fazla bilgi"
+  },
+  "globalNetwork": {
+    "eyebrow": "Küresel Bağlantılar",
+    "titleFirst": "Dünya.",
+    "titleHighlight": "Artık daha yakın.",
+    "description": "Türkiye'yi uluslararası pazarlara bağlayan deniz, kara ve hava yolu taşımacılığı çözümleri.",
+    "button": "Global ağımızı keşfedin",
+    "origin": "Türkiye",
+    "modes": {
+      "sea": "Okyanusların ötesinde",
+      "road": "Sınırların ötesinde",
+      "air": "Gökyüzünün ötesinde"
+    }
+  },
+  "whyUs": {
+    "eyebrow": "Delta Way Yaklaşımı",
+    "titleFirst": "İşinize özel",
+    "titleHighlight": "bir yaklaşım.",
+    "description": "Her işletmenin lojistik ihtiyaçları farklıdır. Yaklaşımımız, sizin ihtiyaçlarınızı anlamakla başlar.",
+    "imageAlt": "Lojistik merkezinde sevkiyat bilgilerini inceleyen lojistik uzmanları",
+    "items": {
+      "customer": {
+        "title": "Müşteri Odaklı Yaklaşım",
+        "description": "İşletmenizi, önceliklerinizi ve taşımacılık ihtiyaçlarınızı anlamaya odaklanıyoruz."
+      },
+      "coordination": {
+        "title": "Uluslararası Koordinasyon",
+        "description": "Sınır ötesi lojistik süreçlerinin farklı aşamalarına koordineli bir yaklaşım."
+      },
+      "communication": {
+        "title": "Açık İletişim",
+        "description": "Lojistik süreçlerinin merkezinde şeffaf ve açık iletişim."
+      },
+      "flexibility": {
+        "title": "Esnek Çözümler",
+        "description": "İşletmenizin ihtiyaç ve gereksinimlerine göre şekillenen taşımacılık planlaması."
+      }
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "titleFirst": "Küresel bir bakış.",
+      "titleHighlight": "Ortak bir amaç.",
+      "description": "İşletmeleri, pazarları ve fırsatları sınırların ötesinde buluşturuyoruz."
+    },
+    "company": {
+      "eyebrow": "Biz Kimiz",
+      "titleFirst": "Lojistiğe",
+      "titleHighlight": "küresel bir bakış.",
+      "introduction": "Delta Way Logistics, Türkiye'yi dünya pazarlarıyla buluşturmaya odaklanan uluslararası bir lojistik şirketidir.",
+      "description": "Lojistiği iş dünyasının önemli bir parçası olarak görüyor; planlama, koordinasyon ve müşterilerimizin ihtiyaçlarını anlamaya dayalı bir yaklaşımı benimsiyoruz.",
+      "subDescription": "Amacımız, işletmelerin ihtiyaç ve hedeflerine göre şekillenen çözümlerle uluslararası taşımacılık süreçlerini daha kolay yönetmelerine yardımcı olmaktır.",
+      "highlight": {
+        "title": "Uluslararası odak.",
+        "description": "Sınırların ötesinde iş dünyası."
+      },
+      "imageAlt": "Kurumsal bir ofiste uluslararası sevkiyat planlarını değerlendiren lojistik uzmanlarının temsili görseli"
+    },
+    "missionVision": {
+      "eyebrow": "Hedeflerimiz",
+      "titleFirst": "Amacımızla",
+      "titleHighlight": "geleceğe doğru.",
+      "mission": {
+        "label": "Amacımız",
+        "title": "Misyonumuz",
+        "description": "Özenli planlama, koordineli taşımacılık ve müşterilerimizin iş hedeflerini destekleyen çözümlerle uluslararası lojistik süreçlerini kolaylaştırmak."
+      },
+      "vision": {
+        "label": "Gelecek Hedefimiz",
+        "title": "Vizyonumuz",
+        "description": "Küresel pazarlarda kalıcı bağlantılar kurarak işletmelerin büyümesine katkı sağlayan, güvenilir bir uluslararası lojistik iş ortağı olmak."
+      }
+    },
+    "commitment": {
+      "eyebrow": "Taahhütlerimiz",
+      "titleFirst": "Birlikte -",
+      "titleHighlight": "Ileriye.",
+      "description": "Uzun vadeli bir bakış açısıyla iş ilişkileri kuruyoruz.",
+      "items": {
+        "responsibility": {
+          "title": "Sorumluluk",
+          "description": "Müşterilerimizin ihtiyaçlarını gözeterek uluslararası taşımacılığın her aşamasında sorumluluk odaklı bir yaklaşım."
+        },
+        "partnership": {
+          "title": "İş Ortaklığı",
+          "description": "Karşılıklı anlayış, iş birliği ve güven temelinde kalıcı iş ilişkileri kurmak."
+        },
+        "improvement": {
+          "title": "Sürekli Gelişim",
+          "description": "Değişen pazarlara, gelişen iş ihtiyaçlarına ve uluslararası lojistik alanındaki yeni fırsatlara uyum sağlamak."
+        }
+      }
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "titleFirst": "Sınırların ötesinde.",
+      "titleHighlight": "Pazarları buluşturuyoruz.",
+      "description": "İşletmenizin ihtiyaçlarına göre şekillenen uluslararası taşımacılık çözümleri."
+    },
+    "overview": {
+      "eyebrow": "Hizmetlerimiz",
+      "titleFirst": "Doğru çözüm.",
+      "titleHighlight": "Doğru yön.",
+      "description": "Her sevkiyatın gereksinimleri farklıdır. Uluslararası taşımacılık çözümlerimiz, işletmenizin ihtiyaçları, öncelikleri ve hedefleri doğrultusunda şekillenir.",
+      "explore": "Hizmeti keşfet",
+      "items": {
+        "sea": {
+          "title": "Denizyolu Taşımacılığı",
+          "subtitle": "Küresel pazarları buluşturuyoruz",
+          "description": "Dünya pazarlarına yük taşımak isteyen işletmeler için uluslararası denizyolu taşımacılığı çözümleri. Sevkiyat ihtiyaçlarınıza uygun taşıma planlaması ve koordinasyonuna odaklanıyoruz.",
+          "imageAlt": "Okyanusta ilerleyen konteyner gemisi"
+        },
+        "road": {
+          "title": "Karayolu Taşımacılığı",
+          "subtitle": "Sınırların ötesine",
+          "description": "Türkiye'yi uluslararası pazarlarla buluşturan karayolu taşımacılığı çözümleri. Esnek planlama ve sınır ötesi taşımacılık koordinasyonuna odaklanıyoruz.",
+          "imageAlt": "Otoyolda ilerleyen uluslararası yük taşıma araçları"
+        },
+        "air": {
+          "title": "Havayolu Taşımacılığı",
+          "subtitle": "Zamanın önemli olduğu anlarda",
+          "description": "Zamanın öncelikli olduğu sevkiyatlar için uluslararası havayolu taşımacılığı çözümleri. İşletmenizin ve yükünüzün gereksinimlerine uygun taşıma seçeneklerini belirlemeye odaklanıyoruz.",
+          "imageAlt": "Uluslararası bir havalimanından kalkış yapan kargo uçağı"
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "Nasıl Çalışıyoruz",
+      "titleFirst": "Talepten",
+      "titleHighlight": "teslimata.",
+      "description": "İşletmenizin ihtiyaçlarını merkeze alan, planlı bir uluslararası taşımacılık yaklaşımı.",
+      "steps": {
+        "enquiry": {
+          "title": "Talep",
+          "description": "Yükünüzü, varış noktanızı ve taşımacılık ihtiyaçlarınızı anlamak."
+        },
+        "planning": {
+          "title": "Planlama",
+          "description": "Sevkiyat ihtiyaçlarınıza uygun taşıma seçeneklerini belirlemek."
+        },
+        "coordination": {
+          "title": "Koordinasyon",
+          "description": "Uluslararası taşımacılık süreçlerini organize ve koordine etmek."
+        },
+        "delivery": {
+          "title": "Teslimat",
+          "description": "Yükünüzün varış noktasına doğru ilerleyişini koordine etmek."
+        }
+      }
+    }
+  },
+  "serviceDetails": {
+    "common": {
+      "eyebrow": "Uluslararası Taşımacılık",
+      "scrollDown": "Hizmeti keşfet",
+      "imageCaption": "Uluslararası Lojistik",
+      "solutions": {
+        "eyebrow": "Taşımacılık Çözümleri",
+        "titleFirst": "Farklı yükler.",
+        "titleHighlight": "Farklı çözümler.",
+        "description": "Yükünüze, varış noktanıza ve sevkiyat gereksinimlerinize uygun taşımacılık seçenekleri."
+      },
+      "advantages": {
+        "eyebrow": "Taşımacılık Avantajları"
+      },
+      "related": {
+        "eyebrow": "Daha Fazlasını Keşfedin",
+        "titleFirst": "Diğer hizmetlerimizi",
+        "titleHighlight": "keşfedin.",
+        "explore": "Hizmeti keşfet"
+      }
+    },
+    "sea": {
+      "hero": {
+        "titleFirst": "Denizyolu",
+        "titleHighlight": "Taşımacılığı.",
+        "breadcrumb": "Denizyolu Taşımacılığı"
+      },
+      "introduction": {
+        "eyebrow": "Uluslararası Denizyolu Taşımacılığı",
+        "titleFirst": "Küresel ticaret.",
+        "titleHighlight": "Denizlerle bağlantı.",
+        "introduction": "Denizyolu taşımacılığı çözümleriyle işletmeleri uluslararası pazarlarda buluşturuyoruz.",
+        "description": "Yük gereksinimleri, taşıma planlaması ve uluslararası koordinasyona odaklanarak ürünlerin dünya pazarlarına ulaşmasını destekliyoruz. İşletmenizin ihtiyaçlarına uygun denizyolu taşımacılığı çözümleri belirlemeyi hedefliyoruz.",
+        "imageAlt": "Uluslararası bir ticari limanda konteyner yükleme operasyonları"
+      },
+      "solutions": {
+        "fcl": {
+          "title": "FCL",
+          "subtitle": "Komple Konteyner Taşımacılığı",
+          "description": "Konteynerin tamamının tek bir müşteriye ayrıldığı, yüklerin birleştirilmesi konusunda daha fazla kontrol sağlayan taşıma seçeneği."
+        },
+        "lcl": {
+          "title": "LCL",
+          "subtitle": "Parsiyel Konteyner Taşımacılığı",
+          "description": "Komple konteyner gerektirmeyen daha küçük hacimli sevkiyatlar için ortak konteyner kapasitesi sunan pratik bir taşıma seçeneği."
+        }
+      },
+      "advantages": {
+        "titleFirst": "Neden",
+        "titleHighlight": "denizyolu taşımacılığı?",
+        "description": "Taşıma kapasitesi, küresel bağlantılar ve maliyet avantajlarıyla uluslararası ticareti destekler.",
+        "items": {
+          "connectivity": {
+            "title": "Küresel Bağlantılar",
+            "description": "Uluslararası pazarları denizyolu ticaret rotaları aracılığıyla birbirine bağlar."
+          },
+          "capacity": {
+            "title": "Yük Kapasitesi",
+            "description": "Büyük hacimli ve ağır yüklerin uzun mesafelerde taşınması için uygun bir seçenektir."
+          },
+          "cost": {
+            "title": "Maliyet Avantajı",
+            "description": "Birçok büyük hacimli ve uzun mesafeli sevkiyat için ekonomik bir taşıma alternatifidir."
+          }
+        }
+      }
+    },
+    "road": {
+      "hero": {
+        "titleFirst": "Karayolu",
+        "titleHighlight": "Taşımacılığı.",
+        "breadcrumb": "Karayolu Taşımacılığı"
+      },
+      "introduction": {
+        "eyebrow": "Uluslararası Karayolu Taşımacılığı",
+        "titleFirst": "Pazarları buluşturuyoruz.",
+        "titleHighlight": "Sınırların ötesinde.",
+        "introduction": "İşletmeleri sınırların ötesindeki pazarlarla buluşturan uluslararası karayolu taşımacılığı çözümleri.",
+        "description": "Yaklaşımımız; taşıma planlamasını, esnek koordinasyonu ve yük gereksinimlerinizi anlamayı bir araya getirir. İşletmenizin hedeflerini ve sevkiyat ihtiyaçlarını destekleyen uygun uluslararası karayolu taşımacılığı çözümleri belirlemeye odaklanıyoruz.",
+        "imageAlt": "Modern bir lojistik merkezinde yük taşıma araçları ve yükleme operasyonları"
+      },
+      "solutions": {
+        "ftl": {
+          "title": "FTL",
+          "subtitle": "Komple Araç Taşımacılığı",
+          "description": "Taşıma aracının tamamının tek bir müşteriye ayrıldığı, yük gereksinimlerine özel planlama sunan taşımacılık seçeneği."
+        },
+        "ltl": {
+          "title": "LTL",
+          "subtitle": "Parsiyel Yük Taşımacılığı",
+          "description": "Daha küçük hacimli sevkiyatların uygun diğer yüklerle birleştirilmesine olanak tanıyan ortak araç kapasitesi."
+        }
+      },
+      "advantages": {
+        "titleFirst": "Neden",
+        "titleHighlight": "karayolu taşımacılığı?",
+        "description": "Uluslararası pazarlarda faaliyet gösteren işletmeler için esnek taşımacılık seçenekleri.",
+        "items": {
+          "flexibility": {
+            "title": "Rota Esnekliği",
+            "description": "Taşıma rotaları ve programları farklı sevkiyat gereksinimlerine göre uyarlanabilir."
+          },
+          "accessibility": {
+            "title": "Doğrudan Erişim",
+            "description": "Uluslararası karayolu ağları üzerinden geniş bir varış noktası yelpazesine erişim sağlar."
+          },
+          "capacity": {
+            "title": "Esnek Taşıma Kapasitesi",
+            "description": "Farklı yük hacimlerine ve sevkiyat gereksinimlerine uygun taşıma seçenekleri sunar."
+          }
+        }
+      }
+    },
+    "air": {
+      "hero": {
+        "titleFirst": "Havayolu",
+        "titleHighlight": "Taşımacılığı.",
+        "breadcrumb": "Havayolu Taşımacılığı"
+      },
+      "introduction": {
+        "eyebrow": "Uluslararası Havayolu Taşımacılığı",
+        "titleFirst": "Her anın",
+        "titleHighlight": "önemli olduğu yerde.",
+        "introduction": "Zamanın ve etkin koordinasyonun önem taşıdığı işletmeler için uluslararası havayolu taşımacılığı çözümleri.",
+        "description": "Havayolu taşımacılığında sevkiyat önceliklerine, yük gereksinimlerine ve taşıma planlamasına odaklanıyoruz. Uygun havayolu taşıma seçeneklerini belirleyerek işletmelerin zaman hassasiyeti olan uluslararası sevkiyatlarını yönetmelerine destek olmayı hedefliyoruz.",
+        "imageAlt": "Uluslararası bir havalimanında kargo uçağı ve yükleme operasyonları"
+      },
+      "solutions": {
+        "general": {
+          "title": "Genel Hava Kargo",
+          "subtitle": "Uluslararası ticari sevkiyatlar",
+          "description": "Yük boyutları, varış noktası ve sevkiyat gereksinimlerine göre planlanan genel ticari ürünlere yönelik havayolu taşıma seçenekleri."
+        },
+        "priority": {
+          "title": "Zaman Hassasiyetli Kargo",
+          "subtitle": "Zaman odaklı taşımacılık",
+          "description": "Teslimat süresinin ve taşıma koordinasyonunun öncelikli olduğu sevkiyatlara yönelik havayolu taşıma seçenekleri."
+        }
+      },
+      "advantages": {
+        "titleFirst": "Neden",
+        "titleHighlight": "havayolu taşımacılığı?",
+        "description": "Hızın, küresel bağlantıların ve zamanlamanın önem taşıdığı uluslararası taşımacılık.",
+        "items": {
+          "speed": {
+            "title": "Daha Hızlı Taşıma",
+            "description": "Birçok diğer uluslararası taşımacılık yöntemine kıyasla daha kısa taşıma süreleri sağlar."
+          },
+          "reach": {
+            "title": "Uluslararası Erişim",
+            "description": "Uluslararası havalimanları ve havayolu taşımacılığı ağları üzerinden küresel pazarlara erişim sağlar."
+          },
+          "timing": {
+            "title": "Zaman Hassasiyetli Sevkiyatlar",
+            "description": "Acil teslimat gereksinimi bulunan yükler için uygun bir taşıma seçeneğidir."
+          }
+        }
+      }
+    }
+  },
+  "networkPage": {
+    "hero": {
+      "titleFirst": "Sınırların ötesinde.",
+      "titleHighlight": "Küresel bağlantılar.",
+      "description": "Denizyolu, karayolu ve havayolu taşımacılığıyla işletmeleri uluslararası pazarlarla buluşturuyoruz."
+    },
+    "introduction": {
+      "eyebrow": "Küresel Ağımız",
+      "titleFirst": "Uluslararası erişim.",
+      "titleHighlight": "Tek bir yön.",
+      "lead": "Uluslararası lojistik, yüklerin farklı varış noktaları arasında taşınmasından çok daha fazlasıdır.",
+      "description": "Denizyolu, karayolu ve havayolu taşımacılığını bir araya getirerek işletmeleri, sevkiyat gereksinimlerine uygun koordineli taşımacılık çözümleriyle uluslararası pazarlara bağlamaya odaklanıyoruz.",
+      "networkLabel": "Uluslararası Bağlantılar",
+      "exploreNetwork": "Küresel ağımızı keşfedin"
+    },
+    "interactive": {
+      "eyebrow": "Küresel Bağlantılar",
+      "titleFirst": "Bağlantılarla dolu",
+      "titleHighlight": "bir dünya.",
+      "description": "Denizyolu, karayolu ve havayolu taşımacılığıyla uluslararası bağlantıları keşfedin.",
+      "origin": "Türkiye",
+      "mapLabel": "Temsili uluslararası taşımacılık ağı",
+      "disclaimer": "Gösterilen bağlantılar temsilidir ve onaylanmış operasyonel rotaları ifade etmez.",
+      "exploreService": "Hizmeti keşfet",
+      "originPoint": "Çıkış Noktası",
+      "filters": {
+        "all": "Tüm Hizmetler",
+        "sea": "Denizyolu",
+        "road": "Karayolu",
+        "air": "Havayolu"
+      },
+      "details": {
+        "all": {
+          "title": "Uluslararası Taşımacılık",
+          "description": "Farklı taşımacılık yöntemleriyle işletmeleri ve uluslararası pazarları birbirine bağlıyoruz."
+        },
+        "sea": {
+          "title": "Uluslararası Denizyolu Taşımacılığı",
+          "description": "Uluslararası limanları birbirine bağlayan ve yüklerin küresel pazarlara taşınmasını destekleyen denizyolu taşımacılığı."
+        },
+        "road": {
+          "title": "Uluslararası Karayolu Taşımacılığı",
+          "description": "Uluslararası karayolu ağları üzerinden işletmeleri birbirine bağlayan sınır ötesi taşımacılık."
+        },
+        "air": {
+          "title": "Uluslararası Havayolu Taşımacılığı",
+          "description": "Zamanlamanın önem taşıdığı sevkiyatlar için uluslararası varış noktalarını birbirine bağlayan havayolu taşımacılığı."
+        }
+      },
+      "controls": {
+        "label": "Harita kontrolleri",
+        "zoomIn": "Yakınlaştır",
+        "zoomOut": "Uzaklaştır",
+        "reset": "Haritayı sıfırla",
+        "zoomHint": "Ağı keşfetmek için yakınlaştırın",
+        "dragHint": "Keşfetmek için haritayı sürükleyin",
+        "togglePan": "Harita sürüklemeyi aç veya kapat",
+        "mobileHint": "Haritayı hareket ettirmek için el simgesine dokunun",
+        "selectDestination": "Bağlantıyı keşfetmek için bir varış noktası seçin.",
+        "closeDestination": "Varış noktası bilgilerini kapat"
+      }
+    },
+    "corridors": {
+      "eyebrow": "Taşımacılık Koridorları",
+      "titleFirst": "Her varış noktası.",
+      "titleHighlight": "Doğru bağlantı.",
+      "description": "Uluslararası taşımacılık, iki noktayı birbirine bağlamaktan çok daha fazlasıdır. Doğru taşıma yöntemi, koordineli planlama ve her gönderinin ihtiyaçlarına göre şekillenen bir yaklaşım gerektirir.",
+      "button": "Taşımacılık ihtiyaçlarınızı görüşelim",
+      "items": {
+        "international": {
+          "title": "Uluslararası Bağlantılar",
+          "description": "Uluslararası ticaretin ve işletmelerin ihtiyaçlarına yönelik sınır ötesi taşımacılık çözümleri."
+        },
+        "multimodal": {
+          "title": "Farklı Taşımacılık Alternatifleri",
+          "description": "Yükün özelliklerine, varış noktasına ve teslimat önceliklerine göre değerlendirilen deniz, kara ve hava yolu taşımacılığı seçenekleri."
+        },
+        "planning": {
+          "title": "Gönderiye Özel Rota Planlaması",
+          "description": "Gönderinizin çıkış noktası, varış noktası, teslimat süresi ve özel gereksinimlerini dikkate alan esnek bir taşımacılık planlama yaklaşımı."
+        }
+      }
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "titleFirst": "Birlikte",
+      "titleHighlight": "ilerleyelim.",
+      "description": "Uluslararası taşımacılık ihtiyaçlarınızı görüşmek ve işletmeniz için doğru çözümü belirlemek üzere ekibimizle iletişime geçin."
+    },
+    "information": {
+      "eyebrow": "İletişime Geçin",
+      "titleFirst": "Birlikte",
+      "titleHighlight": "bir adım atalım.",
+      "description": "İster bir sonraki gönderinizi planlıyor olun, ister yeni taşımacılık alternatiflerini değerlendiriyor olun, sizinle iletişim kurmaktan memnuniyet duyarız.",
+      "pending": "Henüz belirlenmedi",
+      "items": {
+        "email": "E-posta Adresi",
+        "phone": "Telefon",
+        "address": "Ofis Adresi"
+      },
+      "international": {
+        "title": "Uluslararası taşımacılık talepleri",
+        "description": "Deniz, kara ve hava yolu taşımacılığı ile işletmeleri sınırların ötesine bağlayan uluslararası taşımacılık çözümlerine odaklanıyoruz."
+      }
+    },
+    "form": {
+      "title": "Talep oluşturun",
+      "description": "Aşağıdaki formu kullanarak taşımacılık ihtiyaçlarınızı bizimle paylaşabilirsiniz.",
+      "fields": {
+        "fullName": "Ad Soyad",
+        "company": "Firma Adı",
+        "email": "E-posta Adresi",
+        "phone": "Telefon Numarası",
+        "service": "Taşımacılık Hizmeti",
+        "origin": "Çıkış Noktası",
+        "destination": "Varış Noktası",
+        "message": "Gönderi Detayları / Mesaj"
+      },
+      "placeholders": {
+        "fullName": "Adınız ve soyadınız",
+        "company": "Firmanızın adı",
+        "email": "ornek@firma.com",
+        "phone": "+90 ...",
+        "origin": "Ülke veya şehir",
+        "destination": "Ülke veya şehir",
+        "message": "Yükünüz, gönderi gereksinimleriniz, tercih ettiğiniz teslimat tarihi veya diğer detaylar hakkında bilgi verin."
+      },
+      "services": {
+        "sea": "Deniz Yolu",
+        "road": "Kara Yolu",
+        "air": "Hava Yolu",
+        "unsure": "Henüz karar vermedim",
+        "other": "Diğer talepler"
+      },
+      "requiredFields": "Zorunlu alanlar",
+      "previewNotice": "Bu form şu anda ön izleme modundadır. Herhangi bir bilgi gönderilmeyecektir.",
+      "submit": "Talebi Gönder",
+      "submissionNotice": "Zorunlu alanlar dolduruldu. Gönderim hizmeti henüz bağlanmadığı için talebiniz gönderilmedi."
+    }
+  },
+  "notFound": {
+    "title": "Sayfa Bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil.",
+    "backHome": "Ana Sayfaya Dön"
+  }
+}

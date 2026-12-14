@@ -1,0 +1,106 @@
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/inter";
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-primary: #03264c;
+  --color-secondary: #244c6a;
+  --color-accent: #b7864e;
+
+  /* Background colors */
+  --color-canvas: #f7f8fa;
+  --color-surface: #fdf8f4;
+  --color-dark: #0c1c2c;
+
+  /* Text colors */
+  --color-ink: #17202a;
+  --color-muted: #64748b;
+
+  /* Border colors */
+  --color-line: #e2e8f0;
+
+  /* Typography */
+  --font-heading: "Manrope Variable", sans-serif;
+  --font-body: "Inter Variable", sans-serif;
+}
+
+/* Base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-body text-ink antialiased;
+    margin: 0;
+    min-width: 320px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-bold;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  ::selection {
+    @apply bg-primary text-white;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-primary;
+  }
+}
+
+/* Reusable components */
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+
+  .section-label {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-secondary;
+  }
+
+  .section-heading {
+    @apply font-heading text-3xl font-bold leading-tight tracking-tight md:text-4xl lg:text-5xl;
+  }
+
+  .section-description {
+    @apply text-base leading-relaxed text-muted md:text-lg;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-secondary;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-primary px-6 py-3.5 text-sm font-semibold text-primary transition-colors duration-200 hover:bg-primary hover:text-white;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-3.5 text-sm font-semibold text-dark transition-colors duration-200 hover:bg-accent/90;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

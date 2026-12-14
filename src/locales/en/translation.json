@@ -1,0 +1,547 @@
+{
+  "common": {
+    "companyName": "Delta Way Logistics",
+    "getQuote": "Get a Quote",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "exploreServices": "Explore Our Services",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "network": "Global Network",
+    "contact": "Contact Us"
+  },
+  "footer": {
+    "cta": {
+      "titleFirst": "Let's move your",
+      "titleHighlight": "business forward.",
+      "description": "Your next international shipment starts here."
+    },
+    "description": "International logistics solutions connecting businesses and markets through sea, road and air freight.",
+    "services": "Our Services",
+    "company": "Company",
+    "enquiries": "Business Enquiries",
+    "enquiriesDescription": "Have a shipment to plan? Get in touch with our team.",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "services": {
+    "sea": "Sea Freight",
+    "road": "Road Freight",
+    "air": "Air Freight"
+  },
+  "hero": {
+    "eyebrow": "International Logistics",
+    "controls": {
+      "pause": "Pause slideshow",
+      "play": "Play slideshow",
+      "selectService": "Select transportation service"
+    },
+    "slides": {
+      "sea": {
+        "titleFirst": "Connecting markets.",
+        "titleHighlight": "Across oceans.",
+        "description": "International sea freight solutions connecting businesses and global markets across continents."
+      },
+      "road": {
+        "titleFirst": "Connecting businesses.",
+        "titleHighlight": "Beyond borders.",
+        "description": "International road freight solutions designed to connect businesses across borders and markets."
+      },
+      "air": {
+        "titleFirst": "Connecting destinations.",
+        "titleHighlight": "Beyond horizons.",
+        "description": "International air freight solutions for time-sensitive shipments and global business needs."
+      }
+    }
+  },
+  "aboutSection": {
+    "eyebrow": "About Delta Way Logistics",
+    "titleFirst": "One partner.",
+    "titleSecond": "Three ways.",
+    "titleHighlight": "One world.",
+    "description": "Delta Way Logistics brings international sea, road and air freight solutions together, connecting businesses across borders and markets.",
+    "subDescription": "Different transportation modes. One shared purpose: moving your business beyond borders.",
+    "button": "More about us"
+  },
+  "servicesSection": {
+    "eyebrow": "Our Expertise",
+    "titleFirst": "Three ways to move.",
+    "titleHighlight": "One global direction.",
+    "description": "International transportation solutions across sea, road and air, designed around your business needs.",
+    "explore": "Explore service",
+    "viewAll": "View all services",
+    "items": {
+      "sea": {
+        "description": "International maritime freight solutions connecting businesses and global markets across oceans."
+      },
+      "road": {
+        "description": "International road freight solutions connecting businesses across borders and destinations."
+      },
+      "air": {
+        "description": "International air freight solutions for time-sensitive shipments and global transportation needs."
+      }
+    }
+  },
+  "globalNetwork": {
+    "eyebrow": "Global Connectivity",
+    "titleFirst": "The world.",
+    "titleHighlight": "Within reach.",
+    "description": "Connecting Türkiye with international markets through sea, road and air transportation solutions.",
+    "button": "Explore our network",
+    "origin": "Türkiye",
+    "modes": {
+      "sea": "Across oceans",
+      "road": "Across borders",
+      "air": "Across skies"
+    }
+  },
+  "whyUs": {
+    "eyebrow": "The Delta Way Approach",
+    "titleFirst": "Built around",
+    "titleHighlight": "your business.",
+    "description": "Every business has different logistics needs. Our approach begins with understanding yours.",
+    "imageAlt": "Logistics professionals reviewing shipment information in a warehouse",
+    "items": {
+      "customer": {
+        "title": "Customer-Focused Approach",
+        "description": "Understanding your business, priorities and transportation requirements."
+      },
+      "coordination": {
+        "title": "International Coordination",
+        "description": "A coordinated approach to the different stages of cross-border logistics."
+      },
+      "communication": {
+        "title": "Clear Communication",
+        "description": "Keeping clarity and communication at the center of the logistics process."
+      },
+      "flexibility": {
+        "title": "Flexible Solutions",
+        "description": "Transportation planning shaped around your business needs and requirements."
+      }
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "titleFirst": "A global perspective.",
+      "titleHighlight": "A shared purpose.",
+      "description": "Connecting businesses, markets and opportunities beyond borders."
+    },
+    "company": {
+      "eyebrow": "Who We Are",
+      "titleFirst": "Logistics with a",
+      "titleHighlight": "global perspective.",
+      "introduction": "Delta Way Logistics is an international logistics company focused on connecting Türkiye with global markets.",
+      "description": "We approach logistics as an essential part of business, bringing together careful planning, coordination and an understanding of our customers' requirements.",
+      "subDescription": "Our purpose is to help businesses navigate the complexities of international transportation through solutions shaped around their needs and objectives.",
+      "highlight": {
+        "title": "International by focus.",
+        "description": "Business without borders."
+      },
+      "imageAlt": "Illustration of logistics professionals discussing international shipment plans in a corporate office"
+    },
+    "missionVision": {
+      "eyebrow": "Our Direction",
+      "titleFirst": "Purpose meets",
+      "titleHighlight": "direction.",
+      "mission": {
+        "label": "Our Purpose",
+        "title": "Our Mission",
+        "description": "To simplify international logistics through thoughtful planning, coordinated transportation and solutions that support our customers' business objectives."
+      },
+      "vision": {
+        "label": "Our Ambition",
+        "title": "Our Vision",
+        "description": "To become a trusted international logistics partner, contributing to the growth of businesses through lasting connections across global markets."
+      }
+    },
+    "commitment": {
+      "eyebrow": "Our Commitment",
+      "titleFirst": "Moving forward -",
+      "titleHighlight": "Together.",
+      "description": "Building business relationships with a long-term perspective.",
+      "items": {
+        "responsibility": {
+          "title": "Responsibility",
+          "description": "A responsible approach to every stage of international transportation, with attention to our customers' requirements."
+        },
+        "partnership": {
+          "title": "Partnership",
+          "description": "Building lasting business relationships based on mutual understanding, cooperation and trust."
+        },
+        "improvement": {
+          "title": "Continuous Improvement",
+          "description": "Adapting to changing markets, evolving business requirements and new opportunities in international logistics."
+        }
+      }
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "titleFirst": "Beyond borders.",
+      "titleHighlight": "Connecting markets.",
+      "description": "International transportation solutions designed around your business."
+    },
+    "overview": {
+      "eyebrow": "Our Services",
+      "titleFirst": "The right solution.",
+      "titleHighlight": "The right direction.",
+      "description": "Every shipment has different requirements. Our international transportation solutions are shaped around the needs, priorities and objectives of your business.",
+      "explore": "Explore service",
+      "items": {
+        "sea": {
+          "title": "Sea Freight",
+          "subtitle": "Connecting global markets",
+          "description": "International maritime transportation solutions for businesses looking to move goods across global markets. We focus on transportation planning and coordination based on your shipment requirements.",
+          "imageAlt": "Container ship sailing across the ocean"
+        },
+        "road": {
+          "title": "Road Freight",
+          "subtitle": "Moving across borders",
+          "description": "International road transportation solutions connecting Türkiye with overseas markets. Our approach focuses on flexible planning and cross-border transportation coordination.",
+          "imageAlt": "International freight trucks travelling along a highway"
+        },
+        "air": {
+          "title": "Air Freight",
+          "subtitle": "When timing matters",
+          "description": "International air transportation solutions for shipments where timing is a priority. We focus on identifying suitable transportation options based on your business and cargo requirements.",
+          "imageAlt": "Cargo aircraft taking off from an international airport"
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "How We Work",
+      "titleFirst": "From enquiry",
+      "titleHighlight": "to destination.",
+      "description": "A structured approach to international transportation, with your business requirements at the center.",
+      "steps": {
+        "enquiry": {
+          "title": "Enquiry",
+          "description": "Understanding your cargo, destination and transportation requirements."
+        },
+        "planning": {
+          "title": "Planning",
+          "description": "Identifying suitable transportation options based on your shipment needs."
+        },
+        "coordination": {
+          "title": "Coordination",
+          "description": "Organizing and coordinating the international transportation process."
+        },
+        "delivery": {
+          "title": "Delivery",
+          "description": "Coordinating the movement of your shipment towards its destination."
+        }
+      }
+    }
+  },
+  "serviceDetails": {
+    "common": {
+      "eyebrow": "International Transportation",
+      "scrollDown": "Explore the service",
+      "imageCaption": "International Logistics",
+      "solutions": {
+        "eyebrow": "Transportation Solutions",
+        "titleFirst": "Different cargo.",
+        "titleHighlight": "Different solutions.",
+        "description": "Transportation options shaped around your cargo, destination and shipment requirements."
+      },
+      "advantages": {
+        "eyebrow": "Transportation Advantages"
+      },
+      "related": {
+        "eyebrow": "Explore More",
+        "titleFirst": "Explore our",
+        "titleHighlight": "other services.",
+        "explore": "Explore service"
+      }
+    },
+    "sea": {
+      "hero": {
+        "titleFirst": "Sea",
+        "titleHighlight": "Freight.",
+        "breadcrumb": "Sea Freight"
+      },
+      "introduction": {
+        "eyebrow": "International Sea Freight",
+        "titleFirst": "Global trade.",
+        "titleHighlight": "Connected by sea.",
+        "introduction": "Connecting businesses across international markets through maritime transportation solutions.",
+        "description": "Our approach focuses on cargo requirements, transportation planning and international coordination, supporting the movement of goods across global markets. We aim to identify suitable shipping solutions based on the individual needs of your business.",
+        "imageAlt": "Container handling operations at an international commercial seaport"
+      },
+      "solutions": {
+        "fcl": {
+          "title": "FCL",
+          "subtitle": "Full Container Load",
+          "description": "Dedicated container capacity for shipments requiring exclusive use of a shipping container, providing greater control over cargo consolidation."
+        },
+        "lcl": {
+          "title": "LCL",
+          "subtitle": "Less than Container Load",
+          "description": "Shared container capacity for smaller shipments, offering a practical alternative when a full container is not required."
+        }
+      },
+      "advantages": {
+        "titleFirst": "Why choose",
+        "titleHighlight": "sea freight?",
+        "description": "Supporting international trade through capacity, connectivity and cost efficiency.",
+        "items": {
+          "connectivity": {
+            "title": "Global Connectivity",
+            "description": "Connecting international markets through established maritime trade routes."
+          },
+          "capacity": {
+            "title": "Cargo Capacity",
+            "description": "Suitable for transporting large-volume and heavy cargo shipments across long distances."
+          },
+          "cost": {
+            "title": "Cost Efficiency",
+            "description": "An economical transportation option for many large-volume and long-distance shipments."
+          }
+        }
+      }
+    },
+    "road": {
+      "hero": {
+        "titleFirst": "Road",
+        "titleHighlight": "Freight.",
+        "breadcrumb": "Road Freight"
+      },
+      "introduction": {
+        "eyebrow": "International Road Freight",
+        "titleFirst": "Connecting markets.",
+        "titleHighlight": "Across borders.",
+        "introduction": "International road transportation solutions connecting businesses with markets beyond national borders.",
+        "description": "Our approach combines transportation planning, flexible coordination and an understanding of your cargo requirements. We focus on identifying suitable cross-border transportation solutions that support your business objectives and shipment needs.",
+        "imageAlt": "Freight trucks and cargo loading operations at a modern logistics terminal"
+      },
+      "solutions": {
+        "ftl": {
+          "title": "FTL",
+          "subtitle": "Full Truck Load",
+          "description": "Dedicated vehicle capacity for shipments requiring exclusive use of a freight vehicle, with transportation planning based on individual cargo requirements."
+        },
+        "ltl": {
+          "title": "LTL",
+          "subtitle": "Less than Truck Load",
+          "description": "Shared vehicle capacity for smaller shipments, allowing cargo to be consolidated with other compatible freight."
+        }
+      },
+      "advantages": {
+        "titleFirst": "Why choose",
+        "titleHighlight": "road freight?",
+        "description": "Flexible transportation options for businesses operating across international borders.",
+        "items": {
+          "flexibility": {
+            "title": "Route Flexibility",
+            "description": "Transportation routes and schedules can be adapted to different shipment requirements."
+          },
+          "accessibility": {
+            "title": "Direct Accessibility",
+            "description": "Access to a wide range of destinations through established international road networks."
+          },
+          "capacity": {
+            "title": "Adaptable Capacity",
+            "description": "Transportation options suited to different cargo volumes and shipment requirements."
+          }
+        }
+      }
+    },
+    "air": {
+      "hero": {
+        "titleFirst": "Air",
+        "titleHighlight": "Freight.",
+        "breadcrumb": "Air Freight"
+      },
+      "introduction": {
+        "eyebrow": "International Air Freight",
+        "titleFirst": "When every",
+        "titleHighlight": "moment matters.",
+        "introduction": "International air transportation solutions for businesses where time and efficient coordination are essential.",
+        "description": "We approach air freight with a focus on shipment priorities, cargo requirements and transportation planning. By identifying suitable air transportation options, we aim to support businesses in managing time-sensitive shipments across international markets.",
+        "imageAlt": "Cargo aircraft and freight loading operations at an international airport"
+      },
+      "solutions": {
+        "general": {
+          "title": "General Air Cargo",
+          "subtitle": "International commercial shipments",
+          "description": "Air transportation options for general commercial goods, planned according to cargo dimensions, destination and shipment requirements."
+        },
+        "priority": {
+          "title": "Time-Sensitive Cargo",
+          "subtitle": "Time-focused transportation",
+          "description": "Air transportation options for shipments where delivery timing and transportation coordination are key priorities."
+        }
+      },
+      "advantages": {
+        "titleFirst": "Why choose",
+        "titleHighlight": "air freight?",
+        "description": "International transportation where speed, connectivity and timing are essential.",
+        "items": {
+          "speed": {
+            "title": "Faster Transit",
+            "description": "Shorter transportation times compared with many other international freight methods."
+          },
+          "reach": {
+            "title": "International Reach",
+            "description": "Access to global markets through international airport and air transportation networks."
+          },
+          "timing": {
+            "title": "Time-Sensitive Shipments",
+            "description": "A suitable transportation option for cargo with urgent delivery requirements."
+          }
+        }
+      }
+    }
+  },
+  "networkPage": {
+    "hero": {
+      "titleFirst": "Beyond borders.",
+      "titleHighlight": "Connected globally.",
+      "description": "Connecting businesses and international markets through sea, road and air transportation."
+    },
+    "introduction": {
+      "eyebrow": "Our Global Network",
+      "titleFirst": "International reach.",
+      "titleHighlight": "One direction.",
+      "lead": "International logistics is about more than moving goods between destinations.",
+      "description": "By bringing sea, road and air transportation together, we focus on connecting businesses with international markets through coordinated transportation solutions shaped around their shipment requirements.",
+      "networkLabel": "International Connections",
+      "exploreNetwork": "Explore our global network"
+    },
+    "interactive": {
+      "eyebrow": "Global Connectivity",
+      "titleFirst": "A world of",
+      "titleHighlight": "connections.",
+      "description": "Explore international transportation connections by sea, road and air.",
+      "origin": "Türkiye",
+      "mapLabel": "Illustrative international transportation network",
+      "disclaimer": "The connections shown are illustrative and do not represent confirmed operational routes.",
+      "exploreService": "Explore service",
+      "originPoint": "Origin Point",
+      "filters": {
+        "all": "All Services",
+        "sea": "Sea Freight",
+        "road": "Road Freight",
+        "air": "Air Freight"
+      },
+      "details": {
+        "all": {
+          "title": "International Transportation",
+          "description": "Connecting businesses and international markets through different transportation methods."
+        },
+        "sea": {
+          "title": "International Sea Freight",
+          "description": "Maritime transportation connecting international ports and supporting the movement of goods across global markets."
+        },
+        "road": {
+          "title": "International Road Freight",
+          "description": "Cross-border transportation connecting businesses through international road networks."
+        },
+        "air": {
+          "title": "International Air Freight",
+          "description": "Air transportation connecting international destinations for shipments where timing is essential."
+        }
+      },
+      "controls": {
+        "label": "Map controls",
+        "zoomIn": "Zoom in",
+        "zoomOut": "Zoom out",
+        "reset": "Reset map view",
+        "zoomHint": "Zoom in to explore the network",
+        "dragHint": "Drag the map to explore",
+        "togglePan": "Toggle map dragging",
+        "mobileHint": "Tap the hand icon to move the map",
+        "selectDestination": "Select a destination to explore the connection.",
+        "closeDestination": "Close destination information"
+      }
+    },
+    "corridors": {
+      "eyebrow": "Transportation Corridors",
+      "titleFirst": "Every destination.",
+      "titleHighlight": "The right connection.",
+      "description": "International transportation requires more than connecting two locations. It requires the right transportation method, coordinated planning and an approach shaped around the needs of each shipment.",
+      "button": "Discuss your transportation needs",
+      "items": {
+        "international": {
+          "title": "International Connectivity",
+          "description": "Cross-border transportation solutions designed around the requirements of international trade and business."
+        },
+        "multimodal": {
+          "title": "Multiple Transportation Modes",
+          "description": "Sea, road and air freight options evaluated according to cargo requirements, destination and delivery priorities."
+        },
+        "planning": {
+          "title": "Shipment-Specific Route Planning",
+          "description": "A flexible approach to transportation planning that considers your shipment's origin, destination, timing and individual requirements."
+        }
+      }
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "titleFirst": "Let's move",
+      "titleHighlight": "forward together.",
+      "description": "Connect with our team to discuss your international transportation needs and find the right solution for your business."
+    },
+    "information": {
+      "eyebrow": "Get in Touch",
+      "titleFirst": "Let's start",
+      "titleHighlight": "a conversation.",
+      "description": "Whether you are planning your next shipment or exploring new transportation opportunities, we would like to hear from you.",
+      "pending": "To be confirmed",
+      "items": {
+        "email": "Email Address",
+        "phone": "Telephone",
+        "address": "Office Address"
+      },
+      "international": {
+        "title": "International enquiries",
+        "description": "Our focus is international transportation, connecting businesses across borders by sea, road and air."
+      }
+    },
+    "form": {
+      "title": "Send an enquiry",
+      "description": "Tell us about your transportation requirements using the form below.",
+      "fields": {
+        "fullName": "Full name",
+        "company": "Company name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "service": "Transportation service",
+        "origin": "Origin",
+        "destination": "Destination",
+        "message": "Shipment details / Message"
+      },
+      "placeholders": {
+        "fullName": "Your full name",
+        "company": "Your company",
+        "email": "you@company.com",
+        "phone": "+90 ...",
+        "origin": "Country or city",
+        "destination": "Country or city",
+        "message": "Tell us about your cargo, shipment requirements, preferred delivery date or other details."
+      },
+      "services": {
+        "sea": "Sea Freight",
+        "road": "Road Freight",
+        "air": "Air Freight",
+        "unsure": "Not sure yet",
+        "other": "Other enquiry"
+      },
+      "requiredFields": "Required fields",
+      "previewNotice": "This form is currently in preview mode. No information will be transmitted.",
+      "submit": "Send Enquiry",
+      "submissionNotice": "The required fields have been completed. The enquiry has not been sent because the submission service is not connected yet."
+    }
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to Home"
+  }
+}
